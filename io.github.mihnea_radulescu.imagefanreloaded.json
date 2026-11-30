@@ -22,14 +22,14 @@
 				{
 					"type": "archive",
 					"only-arches": ["aarch64"],
-					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.11.11/ImageFanReloaded_Linux_arm64_Flathub.tar.gz",
-					"sha256": "e9d9a672bed5ba3330ba2fed7ca8f27ed0ee9b499513bd35991538fd38225887"
+					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.12.01/ImageFanReloaded_Linux_arm64_Flathub.tar.gz",
+					"sha256": "f3528b2b4190ef06d083b32e61146c526c2efe9662838f4a534451028f554bc8"
 				},
 				{
 					"type": "archive",
 					"only-arches": ["x86_64"],
-					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.11.11/ImageFanReloaded_Linux_x64_Flathub.tar.gz",
-					"sha256": "fd30291dc12bdaf4d4cad5134d698f3af23a779c554f023038bcc94dbe12882b"
+					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.12.01/ImageFanReloaded_Linux_x64_Flathub.tar.gz",
+					"sha256": "a9391c3b916d77b5e4d48e41018d823eda9c294571a0c0195640213bcf86a8a2"
 				}
 			],
 			"build-commands": [
