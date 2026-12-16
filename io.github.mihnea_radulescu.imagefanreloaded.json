@@ -5,7 +5,8 @@
 	"sdk": "org.freedesktop.Sdk",
 	"command": "ImageFanReloaded",
 	"finish-args": [
-		"--socket=x11",
+		"--socket=wayland",
+		"--socket=fallback-x11",
 		"--share=ipc",
 		"--device=dri",
 		"--filesystem=home:ro",
@@ -22,14 +23,14 @@
 				{
 					"type": "archive",
 					"only-arches": ["aarch64"],
-					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.12.01/ImageFanReloaded_Linux_arm64_Flathub.tar.gz",
-					"sha256": "f3528b2b4190ef06d083b32e61146c526c2efe9662838f4a534451028f554bc8"
+					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.12.16/ImageFanReloaded_Linux_arm64_Flathub.tar.gz",
+					"sha256": "93dcee9c94445398373edc737e212857075ab201dcb9b665167cbdfc658eba23"
 				},
 				{
 					"type": "archive",
 					"only-arches": ["x86_64"],
-					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.12.01/ImageFanReloaded_Linux_x64_Flathub.tar.gz",
-					"sha256": "a9391c3b916d77b5e4d48e41018d823eda9c294571a0c0195640213bcf86a8a2"
+					"url": "https://github.com/mihnea-radulescu/imagefanreloaded/releases/download/1.2026.12.16/ImageFanReloaded_Linux_x64_Flathub.tar.gz",
+					"sha256": "a116bfd763e25670488338d3f9ba3c941457809b7e2a8de1b212181ec300f4dc"
 				}
 			],
 			"build-commands": [
